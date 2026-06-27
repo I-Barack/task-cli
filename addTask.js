@@ -15,7 +15,7 @@ export default async function addTask() {
 
     if (!disc) {
       console.log("Description required");
-      process.exit(1);
+      return;
     }
 
     if (values.progress) {

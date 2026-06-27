@@ -1,6 +1,7 @@
 import { parseArgs } from "util";
 import addTask from "./addTask.js";
 import deleteTask from "./deleteTask.js";
+import updateTask from "./updateTask.js";
 
 export const actions = ["add", "update", "delete"];
 export const options = {
@@ -26,7 +27,7 @@ switch (positionals[0]) {
     deleteTask();
     break;
   case "update":
-    addTask();
+    updateTask();
     break;
   default:
     console.log(`Command ${positionals[0]} not found`);
