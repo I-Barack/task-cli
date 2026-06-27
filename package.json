@@ -1,0 +1,17 @@
+{
+  "type": "module",
+  "name": "task-cli",
+  "version": "1.0.0",
+  "description": "Project from Backend Roadmap.sh",
+  "license": "ISC",
+  "author": "summonBarack",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "argv": "^0.0.3",
+    "date-fns": "^4.4.0"
+  }
+}
