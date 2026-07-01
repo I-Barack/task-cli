@@ -19,11 +19,11 @@ export default async function addTask() {
     }
 
     if (values.progress) {
-      taskStatus = "In progress";
+      taskStatus = "progress";
     } else if (values.done) {
-      taskStatus = "Done";
+      taskStatus = "done";
     } else {
-      taskStatus = "Not Started";
+      taskStatus = "todo";
     }
 
     const tasks = await loadTasks();
